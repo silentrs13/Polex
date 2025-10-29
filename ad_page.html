@@ -2,28 +2,33 @@
 <html lang="fa">
 <head>
   <meta charset="UTF-8">
-  <title>تبلیغ داخلی</title>
+  <title>تبلیغ یکتانت</title>
   <style>
     body {
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
       font-family: sans-serif;
       text-align: center;
-      padding: 20px;
-      background-color: #f0f0f0;
-    }
-    #status {
-      margin-top: 20px;
-      font-size: 18px;
-      color: #444;
     }
   </style>
+
+  <!-- اسکریپت یکتانت -->
   <script>
-    window.onload = function() {
-      document.getElementById("status").innerText = "✅ تبلیغ داخلی بارگذاری شد.";
-    };
+    !function(e,t,n){
+      e.yektanetAnalyticsObject=n,e[n]=e[n]||function(){e[n].q.push(arguments)},
+      e[n].q=e[n].q||[];
+      var a=t.getElementsByTagName("head")[0],r=new Date,
+      c="https://cdn.yektanet.com/superscript/7uCCbcTQ/native-com.polex.app-44513/yn_pub.js?v="+
+        r.getFullYear().toString()+"0"+r.getMonth()+"0"+r.getDate()+"0"+r.getHours(),
+      s=t.createElement("link");
+      s.rel="preload"; s.as="script"; s.href=c; a.appendChild(s);
+      var l=t.createElement("script");
+      l.async=!0; l.src=c; a.appendChild(l);
+    }(window,document,"yektanet");
   </script>
 </head>
 <body>
-  <h2>🎬 تبلیغ داخلی اپلیکیشن</h2>
-  <div id="status">در حال نمایش تبلیغ...</div>
+  <!-- این بخش توسط یکتانت پر می‌شه -->
 </body>
 </html>
